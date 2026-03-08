@@ -1,10 +1,10 @@
-# 🧬 Medical Named Entity Recognition (BioNER) using BiLSTM
+# Medical Named Entity Recognition (BioNER) using BiLSTM
 
 > A deep learning pipeline to identify **drugs/chemicals** and **diseases** in biomedical text using a stacked Bidirectional LSTM model built with TensorFlow/Keras.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project tackles **token-level sequence labeling** in the biomedical domain. Given a sentence like:
 
@@ -26,7 +26,7 @@ patients        → O
 
 ---
 
-## 🏷️ Entity Types
+##  Entity Types
 
 | Tag | Description |
 |---|---|
@@ -38,7 +38,7 @@ patients        → O
 
 ---
 
-## 🧠 Model Architecture
+##  Model Architecture
 
 ```
 Input(MAX_LEN=128)
@@ -58,7 +58,7 @@ Input(MAX_LEN=128)
 
 ---
 
-## 🧩 Project Steps
+##  Project Steps
 
 | Step | Description |
 |---|---|
@@ -73,7 +73,7 @@ Input(MAX_LEN=128)
 
 ---
 
-## 📊 Visualisations
+##  Visualisations
 
 - **Figure 1:** NER Tag Distribution — bar chart + entity pie chart
 - **Figure 2:** Sentence Length Histogram
@@ -82,7 +82,7 @@ Input(MAX_LEN=128)
 
 ---
 
-## 🧮 Results Summary
+##  Results Summary
 
 | Entity | Precision | Recall | F1-Score |
 |--------|-----------|--------|----------|
@@ -94,17 +94,17 @@ Input(MAX_LEN=128)
 
 ---
 
-## ⚙️ Requirements
+##  Requirements
 
 ```bash
 pip install tensorflow seqeval datasets matplotlib seaborn scikit-learn
 ```
 
-> 💡 GPU runtime recommended. In Colab: `Runtime → Change runtime type → T4 GPU`
+>  GPU runtime recommended. In Colab: `Runtime → Change runtime type → T4 GPU`
 
 ---
 
-## 🚀 Usage
+##  Usage
 
 Open `BioNER_BiLSTM.ipynb` in **Google Colab** and run all cells top to bottom.
 
@@ -129,7 +129,7 @@ predict_entities("Metformin is used to manage type 2 diabetes and obesity.")
 
 ---
 
-## 🔄 Comparison: General NER vs This Project
+##  Comparison: General NER vs This Project
 
 | Aspect | General NER | BioNER (This Project) |
 |--------|-------------|----------------------|
@@ -142,7 +142,7 @@ predict_entities("Metformin is used to manage type 2 diabetes and obesity.")
 
 ---
 
-## 💡 Future Improvements
+##  Future Improvements
 
 - **BiLSTM-CRF** — Add a CRF layer for better tag sequence consistency
 - **BioBERT embeddings** — Replace learned embeddings with `dmis-lab/biobert-base-cased-v1.2`
@@ -151,7 +151,7 @@ predict_entities("Metformin is used to manage type 2 diabetes and obesity.")
 
 ---
 
-## 📁 File Structure
+##  File Structure
 
 ```
 BioNER_BiLSTM/
